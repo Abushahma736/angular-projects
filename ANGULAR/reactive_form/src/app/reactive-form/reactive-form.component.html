@@ -1,0 +1,67 @@
+<div class="form-container">
+  <h2>User Registration Form</h2>
+
+  <form [formGroup]="regForm" (ngSubmit)="onSubmit()">
+
+    <label>Full Name</label>
+    <input type="text" formControlName="fullName">
+    <div *ngIf="regForm.get('fullName')?.invalid && regForm.get('fullName')?.touched" class="error">
+      Full name is required (min 3 chars).
+    </div>
+
+    <label>Email</label>
+    <input type="email" formControlName="email">
+    <div *ngIf="regForm.get('email')?.invalid && regForm.get('email')?.touched" class="error">
+      Enter a valid email.
+    </div>
+
+    <label>Phone</label>
+    <input type="text" formControlName="phone">
+    <div *ngIf="regForm.get('phone')?.invalid && regForm.get('phone')?.touched" class="error">
+      Enter a valid 10-digit phone number.
+    </div>
+
+    <label>Date of Birth</label>
+    <input type="date" formControlName="dob">
+
+    <label>Gender</label>
+    <select formControlName="gender">
+      <option value="" disabled>Select</option>
+      <option value="Male">Male</option>
+      <option value="Female">Female</option>
+      <option value="Other">Other</option>
+    </select>
+
+    <label>Address</label>
+    <textarea rows="2" formControlName="address"></textarea>
+
+    <label>City</label>
+    <input type="text" formControlName="city">
+
+    <label>State</label>
+    <input type="text" formControlName="state">
+
+    <label>Country</label>
+    <input type="text" formControlName="country">
+
+    <label>ZIP Code</label>
+    <input type="text" formControlName="zip">
+    <div *ngIf="regForm.get('zip')?.invalid && regForm.get('zip')?.touched" class="error">
+      Enter a valid 6-digit ZIP code.
+    </div>
+
+    <label>Username</label>
+    <input type="text" formControlName="username">
+
+    <label>Password</label>
+    <input type="password" formControlName="password">
+
+    <label>Confirm Password</label>
+    <input type="password" formControlName="confirmPassword">
+    <div *ngIf="regForm.errors?.['mismatch'] && regForm.get('confirmPassword')?.touched" class="error">
+      Passwords do not match.
+    </div>
+
+    <button type="submit" [disabled]="regForm.invalid">Register</button>
+  </form>
+</div>

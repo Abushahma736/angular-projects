@@ -1,0 +1,13 @@
+<h2>{{ title }}</h2>
+
+<!-- Uppercase & Lowercase Pipe -->
+<p>Uppercase: {{ name | uppercase }}</p>
+<p>Lowercase: {{ name | lowercase }}</p>
+
+<!-- Date Pipe -->
+<p>Today (short): {{ today | date:'shortDate' }}</p>
+<p>Today (full): {{ today | date:'fullDate' }}</p>
+
+<!-- Currency Pipe -->
+<p>Price (INR): {{ price | currency:'INR' }}</p>
+<p>Price (USD): {{ price | currency:'USD' }}</p>

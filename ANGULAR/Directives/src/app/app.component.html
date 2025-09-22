@@ -1,0 +1,34 @@
+<div class="container">
+  <h1>{{ title }}</h1>
+
+  <!-- *ngIf Example -->
+  <div class="card login-status">
+    <h2>Login Status</h2>
+    <p *ngIf="isLoggedIn; else loggedOut" class="success">
+      ✅ Welcome back, abushahma!
+    </p>
+    <ng-template #loggedOut>
+      <p class="error">❌ Please log in to continue.</p>
+    </ng-template>
+  </div>
+
+  <!-- *ngFor Example -->
+  <div class="card">
+    <h2>Fruit List</h2>
+    <ul>
+      <li *ngFor="let fruit of fruits">{{ fruit }}</li>
+    </ul>
+  </div>
+
+  <!-- ngClass & ngStyle Example -->
+  <div class="card">
+    <h2>User List</h2>
+    <ul>
+      <li *ngFor="let user of users"
+          [ngClass]="{ 'active-user': user.status === 'active', 'inactive-user': user.status === 'inactive' }"
+          [ngStyle]="{ 'font-size.px': user.status === 'active' ? 18 : 14 }">
+        {{ user.name }} - <b>{{ user.status | uppercase }}</b>
+      </li>
+    </ul>
+  </div>
+</div>

@@ -1,0 +1,71 @@
+/* Main Container */
+.container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  color: #4a148c;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+}
+
+/* Card Style */
+.card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+/* Lists */
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  background: #f5f5f5;
+  margin: 8px 0;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+li:hover {
+  background: #e1bee7;
+  cursor: pointer;
+}
+
+/* ngIf Example Styles */
+.success {
+  color: green;
+  font-weight: bold;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+/* ngClass Example Styles */
+.active-user {
+  color: #1b5e20;
+  font-weight: bold;
+  background: #c8e6c9;
+}
+
+.inactive-user {
+  color: #b71c1c;
+  background: #ffcdd2;
+}
